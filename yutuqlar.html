@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Maktab TV — O‘quvchilar yutuqlari</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">
+          <a href="index.html">MAKTAB <span>TV</span></a>
+        </div>
+        <nav class="main-nav">
+          <a href="index.html" class="btn">Bosh sahifa</a>
+          <a href="videos.html" class="btn">Videolar</a>
+          <a href="news.html" class="btn">Yangiliklar</a>
+          <a href="library.html" class="btn">Kutubxona</a>
+          <a href="yutuqlar.html" class="active">Yutuqlar</a>
+          <a href="contact.html" class="btn">Aloqa</a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- MAIN CONTENT -->
+    <main class="container" style="padding: 40px 0">
+      <h1>🏆 O‘quvchilar yutuqlari</h1>
+      <p class="muted">Maktabimiz faxrlari va erishilgan muvaffaqiyatlar.</p>
+
+      <!-- Yutuq qo‘shish formasi -->
+      <div class="ach-form">
+        <form id="achForm">
+          <input
+            type="text"
+            id="achName"
+            placeholder="O‘quvchi ismi"
+            required
+          />
+          <input
+            type="text"
+            id="achDesc"
+            placeholder="Yutuq (masalan: Matematika olimpiadasi 1-o‘rin)"
+            required
+          />
+          <button type="submit" class="btn primary">Qo‘shish</button>
+        </form>
+      </div>
+
+      <!-- Yutuqlar ro‘yxati -->
+      <div id="achList" class="ach-grid">
+        <div class="ach-card">
+          <span class="icon">🏅</span>
+          <h4>Hozircha yutuqlar yo‘q</h4>
+          <p>Formadan foydalanib qo‘shishingiz mumkin.</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <p>
+          © <span id="year"></span> — Maktab TV. O‘quvchilar yutuqlari bo‘limi.
+        </p>
+      </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="app.js"></script>
+  </body>
+</html>
